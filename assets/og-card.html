@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: #080a0d;
+    font-family: 'Courier New', 'Lucida Console', monospace;
+  }
+  .stripes {
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(
+        -55deg,
+        transparent 0px,
+        transparent 52px,
+        rgba(30, 60, 100, 0.030) 52px,
+        rgba(30, 60, 100, 0.030) 54px
+      );
+  }
+  .glow-blob {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 860px;
+    height: 420px;
+    background: radial-gradient(ellipse, rgba(111, 138, 168, 0.10) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .card {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 80px;
+  }
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 28px; left: 60px; right: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #2e4a60, transparent);
+  }
+  .card::after {
+    content: '';
+    position: absolute;
+    bottom: 28px; left: 60px; right: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #2e4a60, transparent);
+  }
+  .red-bar {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 6px;
+    background: #4d6e8a;
+  }
+  .lab-tag {
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    color: #485a6a;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .name {
+    font-size: 62px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: #dde6f0;
+    line-height: 1;
+    margin-bottom: 22px;
+    text-shadow:
+      0 0 80px rgba(111, 138, 168, 0.24),
+      0 0 30px rgba(111, 138, 168, 0.12);
+  }
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 820px;
+    margin-bottom: 22px;
+  }
+  .div-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #1a2e40);
+  }
+  .div-line:last-child {
+    background: linear-gradient(90deg, #1a2e40, transparent);
+  }
+  .div-mark {
+    color: #8fb8d8;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    white-space: nowrap;
+  }
+  .epithet {
+    font-size: 19px;
+    color: #8fb8d8;
+    letter-spacing: 0.06em;
+    font-style: italic;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  .tags { display: flex; gap: 14px; }
+  .tag {
+    font-size: 13px;
+    color: #8fb8d8;
+    border: 1px solid #1a2e40;
+    padding: 4px 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: rgba(111, 138, 168, 0.05);
+  }
+</style>
+</head>
+<body>
+  <div class="stripes"></div>
+  <div class="red-bar"></div>
+  <div class="glow-blob"></div>
+  <div class="card">
+    <div class="lab-tag">The Elect &mdash; Voice Lab &middot; The Basel Program</div>
+    <div class="name">THE BASEL PROGRAM</div>
+    <div class="divider">
+      <span class="div-line"></span>
+      <span class="div-mark">&#x25A0; ANTISEMITISM IS NOT A PREJUDICE BUT A REACTION &#x25A0;</span>
+      <span class="div-line"></span>
+    </div>
+    <div class="epithet">Der Judenstaat &mdash; the secular engineer of the Jewish State</div>
+    <div class="tags">
+      <span class="tag">7B parameters</span>
+      <span class="tag">Public domain</span>
+      <span class="tag">CC-BY-NC-4.0</span>
+    </div>
+  </div>
+</body>
+</html>
